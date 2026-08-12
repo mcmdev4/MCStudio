@@ -1,0 +1,36 @@
+body {
+    background-image: url(pexels-jplenio-1103970.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    color: rgb(61, 61, 61);
+    font-family: Arial;
+    font-size: xx-large;
+    text-align: center;
+}
+
+.mainbttn {
+    padding: 20px;
+    background-color: rgb(0, 219, 219);
+    border-radius: 15px;
+    font-size: x-large;
+    font-family: arial;
+}
+
+.sidebttn {
+    padding: 20px;
+    background-color: rgba(0, 0, 27, 0);
+    border-radius: 15px;
+    font-size: x-large;
+    font-family: arial;
+}
+
+button {
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(61, 61, 61);
+}
